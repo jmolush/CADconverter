@@ -1,0 +1,223 @@
+{
+  "_comment": "CAD Converter classification rules (tool default). First matching category wins (top to bottom). 'keywords' are regular expressions matched case-insensitively against the product name. A category name with '/' makes a sub-folder. Override per project without editing this file: put cad_classify_rules.json in $JOB or $HIP, or point Advanced > Rules File at one. In an override, a category with the same name replaces this one (add \"extend\": true to add keywords instead) and new categories are checked first.",
+  "categories": [
+    {
+      "name": "Bearings",
+      "keywords": [
+        "bearing",
+        "\\b\\d{3,4}-?2RS",
+        "2rsh?\\b",
+        "bushing",
+        "\\bGFM-",
+        "\\bbush\\b"
+      ]
+    },
+    {
+      "name": "Fasteners/Bolts",
+      "keywords": [
+        "\\bbolt",
+        "\\bscrew",
+        "cap head",
+        "csk",
+        "socket head",
+        "set screw",
+        "\\bstud\\b",
+        "\\bM\\d{1,2}x\\d{1,3}\\b",
+        "shoulder bolt",
+        "thumb ?screw"
+      ]
+    },
+    {
+      "name": "Fasteners/Nuts",
+      "keywords": [
+        "\\bnut\\b",
+        "nyloc",
+        "lock ?nut",
+        "hex ?nut",
+        "wing ?nut",
+        "t-?nut"
+      ]
+    },
+    {
+      "name": "Fasteners/Washers",
+      "keywords": [
+        "washer"
+      ]
+    },
+    {
+      "name": "Fasteners/Pins",
+      "keywords": [
+        "dowel",
+        "\\bpin\\b",
+        "e-clip",
+        "circlip",
+        "\\bclip\\b",
+        "rivet",
+        "retaining ring",
+        "spring pin"
+      ]
+    },
+    {
+      "name": "Fasteners/Inserts",
+      "keywords": [
+        "\\binsert\\b",
+        "helicoil",
+        "standoff",
+        "spacer",
+        "threaded insert",
+        "rivnut"
+      ]
+    },
+    {
+      "name": "Springs",
+      "keywords": [
+        "spring"
+      ]
+    },
+    {
+      "name": "Seals",
+      "keywords": [
+        "o-?ring",
+        "\\bseal\\b",
+        "gasket",
+        "\\bwiper\\b"
+      ]
+    },
+    {
+      "name": "Gears",
+      "keywords": [
+        "\\bgear",
+        "sprocket",
+        "pinion",
+        "\\brack\\b",
+        "\\bworm\\b"
+      ]
+    },
+    {
+      "name": "Hardware",
+      "keywords": [
+        "shackle",
+        "buckle",
+        "\\blink\\b",
+        "hinge",
+        "\\bhook\\b",
+        "eye ?bolt",
+        "clevis",
+        "grommet",
+        "handle",
+        "latch"
+      ]
+    },
+    {
+      "name": "Straps",
+      "keywords": [
+        "strap",
+        "webbing",
+        "\\bbelt\\b"
+      ]
+    },
+    {
+      "name": "Cables_Hoses",
+      "keywords": [
+        "cable",
+        "hose",
+        "\\bwire\\b",
+        "\\btube\\b",
+        "harness"
+      ]
+    },
+    {
+      "name": "Electrical",
+      "keywords": [
+        "connector",
+        "\\bpcb\\b",
+        "motor",
+        "switch",
+        "\\bled\\b",
+        "sensor",
+        "battery"
+      ]
+    },
+    {
+      "name": "Wheels",
+      "keywords": [
+        "wheel",
+        "tyre",
+        "\\btire",
+        "\\brim\\b",
+        "caster",
+        "castor",
+        "pulley",
+        "roller"
+      ]
+    },
+    {
+      "name": "Shafts",
+      "keywords": [
+        "\\bshaft",
+        "\\baxle",
+        "spindle",
+        "\\brod\\b",
+        "lead ?screw",
+        "ball ?screw"
+      ]
+    },
+    {
+      "name": "Glass_Clear",
+      "keywords": [
+        "glass",
+        "\\blens",
+        "\\bwindow\\b",
+        "acrylic",
+        "perspex",
+        "polycarbonate",
+        "visor"
+      ]
+    },
+    {
+      "name": "Labels",
+      "keywords": [
+        "\\blabel",
+        "decal",
+        "sticker",
+        "\\blogo\\b",
+        "nameplate"
+      ]
+    },
+    {
+      "name": "Structure/Extrusions",
+      "keywords": [
+        "extrusion",
+        "\\bprofile\\b",
+        "t-?slot",
+        "80/20",
+        "8020",
+        "\\brail\\b"
+      ]
+    },
+    {
+      "name": "Structure/Brackets",
+      "keywords": [
+        "bracket",
+        "gusset",
+        "\\bmount\\b",
+        "\\bangle\\b",
+        "\\bcleat\\b"
+      ]
+    },
+    {
+      "name": "Structure/Panels",
+      "keywords": [
+        "\\bplate\\b",
+        "\\bpanel",
+        "\\bsheet\\b",
+        "\\bcover\\b",
+        "\\bskin\\b",
+        "\\blid\\b"
+      ]
+    }
+  ],
+  "purchased_pattern": "(?<![A-Za-z0-9])\\d{4,5}[A-Z]\\d{2,4}(?![A-Za-z0-9])",
+  "custom_pattern": "^[A-Z]{1,6}(?:[-_][A-Z0-9]+)*[-_]?\\d{4,}",
+  "custom_family_digits": 2
+}
