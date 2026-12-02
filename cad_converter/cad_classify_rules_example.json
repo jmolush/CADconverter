@@ -1,0 +1,22 @@
+{
+  "_comment": "Project override for CAD Converter classification. Save as cad_classify_rules.json in $JOB or $HIP (or set Advanced > Rules File). Same-name categories replace the default (\"extend\": true adds keywords); new ones are checked first.",
+  "categories": [
+    {
+      "name": "Bearings",
+      "extend": true,
+      "keywords": [
+        "\\bIGUS\\b"
+      ]
+    },
+    {
+      "name": "Vehicle/Body",
+      "keywords": [
+        "\\bdoor\\b",
+        "bonnet",
+        "\\bhood\\b",
+        "fender",
+        "bumper"
+      ]
+    }
+  ]
+}

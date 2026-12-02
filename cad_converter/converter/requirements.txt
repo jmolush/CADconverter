@@ -1,0 +1,3 @@
+# CAD Converter runtime (local venv, built from the system Python on first setup)
+cadquery-ocp-novtk==8.0.1.1.0
+numpy>=2.0,<3
